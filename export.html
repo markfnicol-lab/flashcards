@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+
+    <meta charset="UTF-8" />
+    <title>PTLC Deck Export</title>
+    <style>
+      @page { size: 252pt 180pt; margin: 0; }
+      html, body { margin: 0; padding: 0; background: #fff; }
+      .print-page { width: 252pt; height: 180pt; overflow: hidden; break-after: page; page-break-after: always; }
+      .print-page:last-child { break-after: auto; page-break-after: auto; }
+      /* strip the on-screen chrome from the face surface */
+      .print-page .face-outer { box-shadow: none !important; background: transparent !important; }
+    </style>
+    <script type="module" crossorigin src="/assets/export-DGI5LNfC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/deckFaces-C0Mf9ur5.js">
+    <link rel="stylesheet" crossorigin href="/assets/deckFaces-BjH1blST.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
